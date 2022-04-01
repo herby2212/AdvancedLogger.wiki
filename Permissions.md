@@ -1,0 +1,1 @@
+A list of all permissions to optimize the use of AdvancedLogger.
